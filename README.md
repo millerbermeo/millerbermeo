@@ -94,12 +94,7 @@ Construyo **plataformas SaaS, sistemas POS y automatizaciones con IA** que funci
 ## `$ git log --stats`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=millerbermeo&show_icons=true&hide_border=true&bg_color=0a0a0c&title_color=a99dff&icon_color=a99dff&text_color=a1a1a6&ring_color=5b4ae6&locale=es" alt="Estadísticas de GitHub" />
-  <img height="170" src="https://streak-stats.demolab.com?user=millerbermeo&hide_border=true&background=0a0a0c&ring=5b4ae6&fire=a99dff&currStreakNum=f5f5f7&sideNums=f5f5f7&currStreakLabel=a99dff&sideLabels=a1a1a6&dates=8b8b92&stroke=1c1c1f&locale=es" alt="Racha de contribuciones" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=millerbermeo&bg_color=0a0a0c&color=a1a1a6&line=a99dff&point=f5f5f7&area=true&area_color=5b4ae6&hide_border=true&title_color=a99dff&custom_title=Actividad%20reciente" alt="Gráfico de actividad" />
+  <img src="https://streak-stats.demolab.com?user=millerbermeo&hide_border=true&background=0a0a0c&ring=5b4ae6&fire=a99dff&currStreakNum=f5f5f7&sideNums=f5f5f7&currStreakLabel=a99dff&sideLabels=a1a1a6&dates=8b8b92&stroke=1c1c1f&locale=es" alt="Racha de contribuciones" />
 </p>
 
 <br />
